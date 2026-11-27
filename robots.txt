@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikesaintlouis-escenarios.vercel.app/sitemap.xml
